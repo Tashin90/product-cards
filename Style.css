@@ -1,0 +1,76 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+    padding:30px;
+}
+
+.card{
+    width:250px;
+    height:400px;
+    padding:15px;
+    margin:10px;
+    background:white;
+    overflow:auto;
+    text-align:center;
+    box-shadow:0 4px 8px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.card img{
+    width:100%;
+    height:150px;
+    object-fit:cover;
+}
+
+.card h2{
+    margin:10px 0;
+}
+
+.card p{
+    margin:10px 0;
+}
+
+.card h3{
+    color:green;
+}
+
+/* Different Borders */
+.card1{
+    border:3px solid blue;
+    border-radius:10px;
+}
+
+.card2{
+    border:3px dashed red;
+    border-radius:15px;
+}
+
+.card3{
+    border:4px solid green;
+    border-radius:20px;
+}
+
+.card4{
+    border:4px dotted purple;
+    border-radius:25px;
+}
+
+/* Hover Effect */
+.card:hover{
+    background:#e8f4ff;
+    border-color:black;
+    transform:translateY(-5px);
+}
